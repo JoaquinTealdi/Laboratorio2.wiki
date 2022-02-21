@@ -13,4 +13,7 @@ Los 4 pilares de la POO son abstracción, encapsulamiento, herencia y polimorfis
 
 **Herencia:** La herencia organiza y facilita el polimorfismo y el encapsulamiento, permitiendo a los objetos ser definidos y creados como tipos especializados de objetos preexistentes. Cuando un objeto hereda de más de una clase se dice que hay herencia múltiple, siendo ésta de alta complejidad técnica por lo cual suele recurrirse a la herencia virtual para evitar la duplicación de datos.
 
-**Polimorfismo:** Es uno de los 4 pilares de POO junto con la Abstracción, Encapsulamiento y Herencia. Como su nombre lo indica, poli => "muchos" morfismo "formas", hace referencia a las diferentes formas que puede llegar a tomar un objeto y las diferentes formas en que se puede implementar un método dependiendo de la clase y la manera en que se realice la implementación de éstos.
+**Polimorfismo:** Es uno de los 4 pilares de POO junto con la Abstracción, Encapsulamiento y Herencia. Como su nombre lo indica: 
+                           poli => "muchos" 
+                           morfismo "formas" 
+Hace referencia a las diferentes formas que puede llegar a tomar un objeto y las diferentes formas en que se puede implementar un método dependiendo de la clase y la manera en que se realice la implementación de éstos.
